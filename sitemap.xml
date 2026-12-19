@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://hsesolutions.ge/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hsesolutions.ge/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://hsesolutions.ge/ka/index.html"/>
+  </url>
+  <url>
+    <loc>https://hsesolutions.ge/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hsesolutions.ge/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://hsesolutions.ge/ka/services.html"/>
+  </url>
+  <url>
+    <loc>https://hsesolutions.ge/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hsesolutions.ge/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://hsesolutions.ge/ka/faq.html"/>
+  </url>
+  <url>
+    <loc>https://hsesolutions.ge/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hsesolutions.ge/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://hsesolutions.ge/ka/contact.html"/>
+  </url>
+  <url><loc>https://hsesolutions.ge/ka/index.html</loc></url>
+  <url><loc>https://hsesolutions.ge/ka/services.html</loc></url>
+  <url><loc>https://hsesolutions.ge/ka/faq.html</loc></url>
+  <url><loc>https://hsesolutions.ge/ka/contact.html</loc></url>
+</urlset>
