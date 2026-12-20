@@ -49,6 +49,6 @@ Then visit `http://localhost:8000`.
 
 ## SEO and deployment
 
-The page metadata, language alternates, structured data, robots rules, and sitemap use `https://www.hsesolutions.ge/` as the production domain. Before deployment, confirm that this domain and all contact details are correct.
+The page metadata, language alternates, structured data, robots rules, and sitemap use the GitHub Pages project URL: `https://sghudushauri.github.io/HSE_Solutions/`.
 
-Publish the complete project directory at the domain root so that `/index.html`, `/ka/index.html`, `/robots.txt`, and `/sitemap.xml` are available.
+Enable GitHub Pages in the repository settings and select **GitHub Actions** as the deployment source. The site will then be available at the URL above. If the repository owner or name changes, update the absolute URLs in the page metadata, structured data, `robots.txt`, and `sitemap.xml`.
