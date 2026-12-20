@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hsesolutions.ge/sitemap.xml
+Sitemap: https://www.hsesolutions.ge/sitemap.xml

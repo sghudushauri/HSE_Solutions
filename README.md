@@ -34,6 +34,9 @@ Then visit `http://localhost:8000`.
 |-- contact.html
 |-- style.css
 |-- favicon.svg
+|-- assets/
+|   |-- bpg-mrgvlovani-caps-2010.ttf
+|   `-- home-hero.jpg
 |-- robots.txt
 |-- sitemap.xml
 |-- README.md
@@ -46,6 +49,6 @@ Then visit `http://localhost:8000`.
 
 ## SEO and deployment
 
-The page metadata, language alternates, structured data, robots rules, and sitemap use `https://hsesolutions.ge/` as the production domain. Before deployment, confirm that this domain and all contact details are correct.
+The page metadata, language alternates, structured data, robots rules, and sitemap use `https://www.hsesolutions.ge/` as the production domain. Before deployment, confirm that this domain and all contact details are correct.
 
 Publish the complete project directory at the domain root so that `/index.html`, `/ka/index.html`, `/robots.txt`, and `/sitemap.xml` are available.

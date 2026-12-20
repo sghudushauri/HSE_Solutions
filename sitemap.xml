@@ -2,27 +2,51 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://hsesolutions.ge/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hsesolutions.ge/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://hsesolutions.ge/ka/index.html"/>
+    <loc>https://www.hsesolutions.ge/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hsesolutions.ge/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://www.hsesolutions.ge/ka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hsesolutions.ge/"/>
   </url>
   <url>
-    <loc>https://hsesolutions.ge/services.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hsesolutions.ge/services.html"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://hsesolutions.ge/ka/services.html"/>
+    <loc>https://www.hsesolutions.ge/ka/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hsesolutions.ge/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://www.hsesolutions.ge/ka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hsesolutions.ge/"/>
   </url>
   <url>
-    <loc>https://hsesolutions.ge/faq.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hsesolutions.ge/faq.html"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://hsesolutions.ge/ka/faq.html"/>
+    <loc>https://www.hsesolutions.ge/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hsesolutions.ge/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://www.hsesolutions.ge/ka/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hsesolutions.ge/services.html"/>
   </url>
   <url>
-    <loc>https://hsesolutions.ge/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hsesolutions.ge/contact.html"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://hsesolutions.ge/ka/contact.html"/>
+    <loc>https://www.hsesolutions.ge/ka/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hsesolutions.ge/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://www.hsesolutions.ge/ka/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hsesolutions.ge/services.html"/>
   </url>
-  <url><loc>https://hsesolutions.ge/ka/index.html</loc></url>
-  <url><loc>https://hsesolutions.ge/ka/services.html</loc></url>
-  <url><loc>https://hsesolutions.ge/ka/faq.html</loc></url>
-  <url><loc>https://hsesolutions.ge/ka/contact.html</loc></url>
+  <url>
+    <loc>https://www.hsesolutions.ge/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hsesolutions.ge/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://www.hsesolutions.ge/ka/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hsesolutions.ge/faq.html"/>
+  </url>
+  <url>
+    <loc>https://www.hsesolutions.ge/ka/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hsesolutions.ge/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://www.hsesolutions.ge/ka/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hsesolutions.ge/faq.html"/>
+  </url>
+  <url>
+    <loc>https://www.hsesolutions.ge/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hsesolutions.ge/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://www.hsesolutions.ge/ka/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hsesolutions.ge/contact.html"/>
+  </url>
+  <url>
+    <loc>https://www.hsesolutions.ge/ka/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hsesolutions.ge/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://www.hsesolutions.ge/ka/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hsesolutions.ge/contact.html"/>
+  </url>
 </urlset>
