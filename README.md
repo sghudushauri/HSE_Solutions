@@ -33,6 +33,7 @@ Then visit `http://localhost:8000`.
 |-- faq.html
 |-- contact.html
 |-- style.css
+|-- favicon.svg
 |-- robots.txt
 |-- sitemap.xml
 |-- README.md
