@@ -33,6 +33,7 @@ Then visit `http://localhost:8000`.
 |-- faq.html
 |-- contact.html
 |-- style.css
+|-- menu.js
 |-- favicon.svg
 |-- assets/
 |   |-- bpg-mrgvlovani-caps-2010.ttf
