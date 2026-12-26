@@ -2,10 +2,13 @@
   --ink:#404441;--ink-soft:#606060;--on-dark:#e0e4e0;--accent:#89c769;--accent-light:#9be079;--focus:#6a9d50;
   --bg:#f7f9f6;--card:#fff;--line:#dce3d8;--muted:#6b716d;
 }
-@font-face{font-family:"BPG Mrgvlovani Caps 2010";src:url("assets/bpg-mrgvlovani-caps-2010.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"BPG Mrgvlovani Caps 2010";src:url("assets/bpg-mrgvlovani-caps-2010.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+10A0-10FF,U+1C90-1CBF,U+2D00-2D2F}
+@font-face{font-family:"November GeL";src:local("November GeL Regular");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"November GeL";src:local("November GeL Bold");font-style:normal;font-weight:700;font-display:swap}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{display:flex;flex-direction:column;min-height:100vh;min-height:100svh;font-family:"BPG Mrgvlovani Caps 2010","Noto Sans Georgian","Manrope",system-ui,sans-serif;font-size:1rem;background:var(--bg);color:var(--ink);line-height:1.7}
+body{display:flex;flex-direction:column;min-height:100vh;min-height:100svh;font-family:"BPG Mrgvlovani Caps 2010","November GeL","Noto Sans Georgian","Manrope",system-ui,sans-serif;font-size:1rem;background:var(--bg);color:var(--ink);line-height:1.7}
+button,input,select,textarea{font-family:inherit}
 main{flex:1}
 a{color:inherit}
 img,svg{max-width:100%}
