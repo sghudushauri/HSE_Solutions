@@ -36,7 +36,7 @@ document.addEventListener("keydown", (event) => {
 });
 
 window.addEventListener("resize", () => {
-  if (window.innerWidth > 1040) {
+  if (window.innerWidth > 1240) {
     setMenuOpen(false);
   }
 });

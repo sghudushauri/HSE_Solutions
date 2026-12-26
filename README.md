@@ -12,6 +12,8 @@ A responsive, bilingual static website for HSE Solutions Georgia.
 - `index.html` / `ka/index.html` - Home
 - `services.html` / `ka/services.html` - Services
 - `faq.html` / `ka/faq.html` - Frequently asked questions
+- `about.html` / `ka/about.html` - About HSE Solutions Georgia
+- `vacancies.html` / `ka/vacancies.html` - Current vacancies and candidate contact
 - `contact.html` / `ka/contact.html` - Contact information
 
 ## Running locally
@@ -31,13 +33,19 @@ Then visit `http://localhost:8000`.
 |-- index.html
 |-- services.html
 |-- faq.html
+|-- about.html
 |-- contact.html
 |-- style.css
 |-- menu.js
+|-- email-form.js
 |-- favicon.svg
 |-- assets/
 |   |-- bpg-mrgvlovani-caps-2010.ttf
-|   `-- home-hero.jpg
+|   |-- home-hero.jpg
+|   |-- safety-audit.png
+|   |-- safety-documentation.png
+|   |-- safety-training.png
+|   `-- system-implementation.png
 |-- robots.txt
 |-- sitemap.xml
 |-- README.md
@@ -45,6 +53,9 @@ Then visit `http://localhost:8000`.
     |-- index.html
     |-- services.html
     |-- faq.html
+    |-- about.html
+    |-- vacancies.html
+    |-- vacancies.html
     `-- contact.html
 ```
 

@@ -49,4 +49,28 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://sghudushauri.github.io/HSE_Solutions/ka/contact.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sghudushauri.github.io/HSE_Solutions/contact.html"/>
   </url>
+  <url>
+    <loc>https://sghudushauri.github.io/HSE_Solutions/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sghudushauri.github.io/HSE_Solutions/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://sghudushauri.github.io/HSE_Solutions/ka/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sghudushauri.github.io/HSE_Solutions/about.html"/>
+  </url>
+  <url>
+    <loc>https://sghudushauri.github.io/HSE_Solutions/ka/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sghudushauri.github.io/HSE_Solutions/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://sghudushauri.github.io/HSE_Solutions/ka/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sghudushauri.github.io/HSE_Solutions/about.html"/>
+  </url>
+  <url>
+    <loc>https://sghudushauri.github.io/HSE_Solutions/vacancies.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sghudushauri.github.io/HSE_Solutions/vacancies.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://sghudushauri.github.io/HSE_Solutions/ka/vacancies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sghudushauri.github.io/HSE_Solutions/vacancies.html"/>
+  </url>
+  <url>
+    <loc>https://sghudushauri.github.io/HSE_Solutions/ka/vacancies.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sghudushauri.github.io/HSE_Solutions/vacancies.html"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://sghudushauri.github.io/HSE_Solutions/ka/vacancies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sghudushauri.github.io/HSE_Solutions/vacancies.html"/>
+  </url>
 </urlset>
