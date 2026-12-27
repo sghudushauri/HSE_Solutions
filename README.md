@@ -43,6 +43,16 @@ Then visit `http://localhost:8000`.
 |   |-- bpg-mrgvlovani-caps-2010.ttf
 |   |-- montserrat-latin-variable.woff2
 |   |-- Montserrat-OFL.txt
+|   |-- partner-google.svg
+|   |-- partner-microsoft.svg
+|   |-- partner-amazon.svg
+|   |-- partner-apple.svg
+|   |-- partner-samsung.svg
+|   |-- partner-toyota.svg
+|   |-- partner-coca-cola.svg
+|   |-- partner-bmw.svg
+|   |-- partner-ikea.svg
+|   |-- partner-dhl.svg
 |   |-- home-hero.jpg
 |   |-- safety-audit.png
 |   |-- safety-documentation.png
@@ -60,6 +70,8 @@ Then visit `http://localhost:8000`.
     |-- vacancies.html
     `-- contact.html
 ```
+
+Partner logo artwork is sourced from [Simple Icons](https://github.com/simple-icons/simple-icons) under CC0 (Google, Apple, Samsung, Toyota, Coca-Cola, BMW, IKEA, DHL) and [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Microsoft_logo.svg) (Microsoft, [Amazon](https://commons.wikimedia.org/wiki/File:Amazon_logo.svg)). Company names and marks remain the property of their respective owners.
 
 ## SEO and deployment
 
