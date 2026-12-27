@@ -41,6 +41,8 @@ Then visit `http://localhost:8000`.
 |-- favicon.svg
 |-- assets/
 |   |-- bpg-mrgvlovani-caps-2010.ttf
+|   |-- montserrat-latin-variable.woff2
+|   |-- Montserrat-OFL.txt
 |   |-- home-hero.jpg
 |   |-- safety-audit.png
 |   |-- safety-documentation.png
