@@ -39,6 +39,7 @@ nav a:hover,nav a[aria-current]{color:#fff;border-bottom-color:var(--accent)}
 .home-page .home-hero .wrap{text-align:center}
 .home-page .home-hero-title{font-size:clamp(1.3rem,3vw,2rem);font-weight:400;line-height:1.3;letter-spacing:.035em;margin-bottom:8px}
 .home-page .home-hero-subtitle{color:#fff;font-size:1rem;max-width:60ch;margin:0 auto}
+.home-page .home-hero-slogan{margin:14px auto 0;color:var(--accent);font-size:clamp(1.05rem,2.2vw,1.35rem);font-weight:700;line-height:1.4;letter-spacing:.02em}
 .scroll-cue{position:absolute;bottom:14px;left:50%;display:grid;place-items:center;width:48px;height:48px;transform:translateX(-50%);color:#fff;text-decoration:none}
 .scroll-cue svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
 .scroll-cue:hover{transform:translate(-50%,3px)}
