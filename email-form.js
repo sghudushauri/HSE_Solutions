@@ -35,6 +35,7 @@ forms.forEach((form) => {
       const response = await fetch(form.action, {
         method: "POST",
         headers: {
+          "Content-Type": "application/json",
           Accept: "application/json",
         },
         body: JSON.stringify(Object.fromEntries(new FormData(form).entries())),
