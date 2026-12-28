@@ -127,6 +127,10 @@ details p{padding:0 20px 18px;color:var(--muted)}
 .form-fields textarea{min-height:140px;resize:vertical}
 .email-form .form-note{color:var(--muted);margin:14px 0}
 .email-form button{font-family:inherit;cursor:pointer}
+.email-form button:disabled{opacity:.7;cursor:wait}
+.form-status{min-height:1.7em;margin-top:12px}
+.form-status[data-state="success"]{color:#27632e;font-weight:700}
+.form-status[data-state="error"]{color:#9c2c2c;font-weight:700}
 footer{background:var(--ink);color:var(--on-dark);padding:34px 0;font-size:1rem}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{text-decoration:none}

@@ -37,6 +37,7 @@ Then visit `http://localhost:8000`.
 |-- contact.html
 |-- style.css
 |-- menu.js
+|-- email-form.js
 |-- favicon.svg
 |-- assets/
 |   |-- bpg-mrgvlovani-caps-2010.ttf
