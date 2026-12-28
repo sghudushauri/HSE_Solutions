@@ -39,24 +39,29 @@
 <h2>ამ ეტაპზე აქტიური ვაკანსია არ მოიძებნა</h2>
 <p>მიუხედავად ამისა, შეგიძლიათ დატოვოთ თქვენი საკონტაქტო ინფორმაცია და მოკლე აღწერა მომავალი შესაძლებლობებისთვის. შეავსეთ ქვემოთ მოცემული ფორმა ან მოგვწერეთ ელფოსტაზე <a href="mailto:info@hsesolutions.ge">info@hsesolutions.ge</a>.</p>
 </div>
-<form class="email-form" id="candidate-form" data-email-form data-email-recipient="info@hsesolutions.ge" data-email-subject-en="Candidate information" data-email-subject-ka="კანდიდატის ინფორმაცია" method="post">
+<form class="email-form" id="candidate-form" data-web3forms action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="00cbad6a-2ab5-4e7e-849a-d69b39a3ea68">
+<input type="hidden" name="subject" value="კანდიდატის ინფორმაცია">
+<input type="hidden" name="from_name" value="HSE Solutions Georgia">
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
 <h2>მოგვიყევით თქვენს შესახებ</h2>
 <div class="form-fields">
 <label>სახელი და გვარი
-<input type="text" name="name" data-email-label="სახელი და გვარი" autocomplete="name" required>
+<input type="text" name="name" autocomplete="name" required>
 </label>
 <label>ელფოსტა
-<input type="email" name="email" data-email-label="ელფოსტა" autocomplete="email" required>
+<input type="email" name="email" autocomplete="email" required>
 </label>
 <label>ტელეფონი (არასავალდებულო)
-<input type="tel" name="phone" data-email-label="ტელეფონი" autocomplete="tel">
+<input type="tel" name="phone" autocomplete="tel">
 </label>
 <label class="field-wide">გამოცდილება და მოკლე წარდგენა
-<textarea name="about" data-email-label="ჩემ შესახებ" maxlength="500" required></textarea>
+<textarea name="about" maxlength="500" required></textarea>
 </label>
 </div>
-<p class="form-note">ღილაკი გახსნის წინასწარ შევსებულ წერილს ელფოსტის პროგრამაში — გაგზავნამდე შეძლებთ მის გადახედვას. თუ ელფოსტის პროგრამა არ გაქვთ, მოგვწერეთ <a href="mailto:info@hsesolutions.ge">info@hsesolutions.ge</a>.</p>
-<button class="btn" type="submit">ელფოსტის მომზადება</button>
+<p class="form-note">შეავსეთ ფორმა და გამოგვიგზავნეთ ინფორმაცია თქვენ შესახებ. ასევე შეგიძლიათ მოგვწეროთ პირდაპირ მეილზე: <a href="mailto:info@hsesolutions.ge">info@hsesolutions.ge</a>.</p>
+<p class="form-status" data-form-status role="status" aria-live="polite" aria-atomic="true"></p>
+<button class="btn" type="submit">მონაცემების გაგზავნა</button>
 </form>
 </div></section></main>
 <footer><div class="wrap">

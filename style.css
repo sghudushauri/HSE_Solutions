@@ -93,10 +93,10 @@ section{padding:60px 0}
 .services li{counter-increment:s;background:var(--card);border:1px solid var(--line);padding:18px 20px 18px 64px;position:relative;font-size:1rem}
 .services li::before{content:counter(s);position:absolute;left:18px;top:16px;width:34px;height:34px;border-radius:50%;background:var(--accent);font-weight:800;display:grid;place-items:center}
 details{background:var(--card);border:1px solid var(--line);margin-bottom:12px}
-summary{cursor:pointer;font-weight:800;padding:16px 20px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary{cursor:pointer;font-weight:800;padding:16px 20px;list-style:none;display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--muted)}
-details[open] summary::after{content:"–"}
+summary::after{content:"";flex:0 0 .55rem;width:.55rem;height:.55rem;margin:.2rem .2rem 0 0;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .18s ease}
+details[open] summary::after{transform:rotate(225deg);margin-top:.45rem}
 details p{padding:0 20px 18px;color:var(--muted)}
 .band{background:var(--accent);padding:24px 0}
 .band .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
@@ -127,6 +127,10 @@ details p{padding:0 20px 18px;color:var(--muted)}
 .form-fields textarea{min-height:140px;resize:vertical}
 .email-form .form-note{color:var(--muted);margin:14px 0}
 .email-form button{font-family:inherit;cursor:pointer}
+.email-form button:disabled{opacity:.7;cursor:wait}
+.form-status{min-height:1.7em;margin-top:12px}
+.form-status[data-state="success"]{color:#27632e;font-weight:700}
+.form-status[data-state="error"]{color:#9c2c2c;font-weight:700}
 footer{background:var(--ink);color:var(--on-dark);padding:34px 0;font-size:1rem}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{text-decoration:none}

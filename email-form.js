@@ -1,40 +1,68 @@
-const forms = document.querySelectorAll("form[data-email-form]");
+const forms = document.querySelectorAll("form[data-web3forms]");
 
 if (forms.length === 0) {
-  throw new Error("No email forms were found.");
+  throw new Error("No Web3Forms forms were found.");
 }
 
 forms.forEach((form) => {
   if (!(form instanceof HTMLFormElement)) {
-    throw new Error("An email form is invalid.");
+    throw new Error("A Web3Forms form is invalid.");
   }
 
-  const recipient = form.dataset.emailRecipient;
-  const subjectEnglish = form.dataset.emailSubjectEn;
-  const subjectGeorgian = form.dataset.emailSubjectKa;
+  const status = form.querySelector("[data-form-status]");
+  const submitButton = form.querySelector('button[type="submit"]');
 
-  if (!recipient || !subjectEnglish || !subjectGeorgian) {
-    throw new Error("An email form is missing its recipient or subject.");
+  if (!(status instanceof HTMLElement) || !(submitButton instanceof HTMLButtonElement)) {
+    throw new Error("A Web3Forms form is missing its status or submit button.");
   }
 
-  form.addEventListener("submit", (event) => {
+  let isSubmitting = false;
+  const isGeorgian = document.documentElement.lang === "ka";
+
+  form.addEventListener("submit", async (event) => {
     event.preventDefault();
 
-    const isGeorgian = document.documentElement.lang === "ka";
-    const subject = isGeorgian ? subjectGeorgian : subjectEnglish;
-    const body = [...form.querySelectorAll("input[name], textarea[name]")]
-      .map((field) => {
-        const label = field.dataset.emailLabel;
-        if (!label) {
-          throw new Error(`The ${field.name} field is missing its email label.`);
-        }
-        const value = field.value.trim();
-        return value ? `${label}: ${value}` : "";
-      })
-      .filter(Boolean)
-      .join("\n\n");
-    const mailto = `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    if (isSubmitting) {
+      return;
+    }
 
-    window.location.href = mailto;
+    isSubmitting = true;
+    submitButton.disabled = true;
+    status.dataset.state = "pending";
+    status.textContent = isGeorgian ? "იგზავნება..." : "Sending...";
+
+    try {
+      const response = await fetch(form.action, {
+        method: "POST",
+        headers: {
+          Accept: "application/json",
+        },
+        body: JSON.stringify(Object.fromEntries(new FormData(form).entries())),
+      });
+      const result = await response.json();
+
+      if (!response.ok || result.success !== true) {
+        status.dataset.state = "error";
+        status.textContent = isGeorgian
+          ? "ფორმის გაგზავნა ვერ მოხერხდა. სცადეთ მოგვიანებით ან მოგვწერეთ ელფოსტაზე."
+          : "Your submission could not be sent. Please try again later or email us directly.";
+        return;
+      }
+
+      form.reset();
+      status.dataset.state = "success";
+      status.textContent = isGeorgian
+        ? "მონაცემები წარმატებით გაიგზავნა. გმადლობთ!"
+        : "Your information was sent successfully. Thank you!";
+    } catch (error) {
+      console.error("Web3Forms submission failed.", error);
+      status.dataset.state = "error";
+      status.textContent = isGeorgian
+        ? "ფორმის გაგზავნა ვერ მოხერხდა. შეამოწმეთ ინტერნეტკავშირი ან მოგვწერეთ ელფოსტაზე."
+        : "Your submission could not be sent. Check your connection or email us directly.";
+    } finally {
+      isSubmitting = false;
+      submitButton.disabled = false;
+    }
   });
 });
