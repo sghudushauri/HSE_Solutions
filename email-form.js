@@ -19,11 +19,19 @@ forms.forEach((form) => {
 
   let isSubmitting = false;
   const isGeorgian = document.documentElement.lang === "ka";
+  const validationErrors = new Map();
 
   if (isGeorgian) {
     form.noValidate = true;
     const requiredFields = form.querySelectorAll("input[required], textarea[required]");
     requiredFields.forEach((field) => {
+      const error = document.createElement("span");
+      error.className = "form-field-error";
+      error.id = `${form.id}-${field.name}-error`;
+      error.setAttribute("aria-live", "polite");
+      field.closest("label").append(error);
+      validationErrors.set(field, error);
+
       const updateValidationMessage = () => {
         if (field.validity.valueMissing) {
           field.setCustomValidity("გთხოვთ, შეავსოთ ეს ველი.");
@@ -31,6 +39,16 @@ forms.forEach((form) => {
           field.setCustomValidity("გთხოვთ, შეიყვანოთ ელფოსტის სწორი მისამართი.");
         } else {
           field.setCustomValidity("");
+        }
+
+        if (field.getAttribute("aria-invalid") === "true") {
+          if (field.validity.valid) {
+            field.removeAttribute("aria-invalid");
+            field.removeAttribute("aria-describedby");
+            error.textContent = "";
+          } else {
+            error.textContent = field.validationMessage;
+          }
         }
       };
 
@@ -50,10 +68,25 @@ forms.forEach((form) => {
     event.preventDefault();
 
     if (!form.checkValidity()) {
-      const invalidField = form.querySelector(":invalid");
+      let firstInvalidField;
+      validationErrors.forEach((error, field) => {
+        if (field.validity.valid) {
+          error.textContent = "";
+          field.removeAttribute("aria-invalid");
+          field.removeAttribute("aria-describedby");
+          return;
+        }
+
+        field.setAttribute("aria-invalid", "true");
+        field.setAttribute("aria-describedby", error.id);
+        error.textContent = field.validationMessage;
+        firstInvalidField = firstInvalidField || field;
+      });
+
+      const invalidField = firstInvalidField || form.querySelector(":invalid");
       if (invalidField instanceof HTMLElement) {
-        status.dataset.state = "error";
-        status.textContent = invalidField.validationMessage;
+        status.removeAttribute("data-state");
+        status.textContent = "";
         invalidField.focus();
       }
       return;

@@ -125,6 +125,7 @@ details p{padding:0 20px 18px;color:var(--muted)}
 .form-fields .field-wide{grid-column:1/-1}
 .form-fields input,.form-fields textarea{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:2px;padding:10px}
 .form-fields textarea{min-height:140px;resize:vertical}
+.form-field-error{color:#9c2c2c;font-size:.9rem;font-weight:700}
 .email-form .form-note{color:var(--muted);margin:14px 0}
 .email-form button{font-family:inherit;cursor:pointer}
 .email-form button:disabled{opacity:.7;cursor:wait}
