@@ -43,16 +43,22 @@ Then visit `http://localhost:8000`.
 |   |-- bpg-mrgvlovani-caps-2010.ttf
 |   |-- montserrat-latin-variable.woff2
 |   |-- Montserrat-OFL.txt
-|   |-- partner-google.svg
-|   |-- partner-microsoft.svg
-|   |-- partner-amazon.svg
-|   |-- partner-apple.svg
-|   |-- partner-samsung.svg
-|   |-- partner-toyota.svg
-|   |-- partner-coca-cola.svg
-|   |-- partner-bmw.svg
-|   |-- partner-ikea.svg
-|   |-- partner-dhl.svg
+|   |-- partner-ice-age.png
+|   |-- partner-lpp.png
+|   |-- partner-varketili-mall.png
+|   |-- partner-auto-space-motors.png
+|   |-- partner-peugeot.png
+|   |-- partner-kumpito.png
+|   |-- partner-sinsay.png
+|   |-- partner-tbilisi-dry-port.png
+|   |-- partner-tbilisi-mall.png
+|   |-- partner-stainless.png
+|   |-- partner-nuf-nuf.png
+|   |-- partner-red-mep.png
+|   |-- partner-neogas.png
+|   |-- partner-labline.png
+|   |-- partner-chimreactive.png
+|   |-- partner-omnic.png
 |   |-- home-hero.jpg
 |   |-- safety-audit.png
 |   |-- safety-documentation.png
@@ -71,7 +77,7 @@ Then visit `http://localhost:8000`.
     `-- contact.html
 ```
 
-Partner logo artwork is sourced from [Simple Icons](https://github.com/simple-icons/simple-icons) under CC0 (Google, Apple, Samsung, Toyota, Coca-Cola, BMW, IKEA, DHL) and [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Microsoft_logo.svg) (Microsoft, [Amazon](https://commons.wikimedia.org/wiki/File:Amazon_logo.svg)). Company names and marks remain the property of their respective owners.
+Partner logos were supplied for use on this site. Company names and marks remain the property of their respective owners.
 
 ## SEO and deployment
 
