@@ -20,6 +20,25 @@ forms.forEach((form) => {
   let isSubmitting = false;
   const isGeorgian = document.documentElement.lang === "ka";
 
+  if (isGeorgian) {
+    const requiredFields = form.querySelectorAll("input[required], textarea[required]");
+    requiredFields.forEach((field) => {
+      const updateValidationMessage = () => {
+        if (field.validity.valueMissing) {
+          field.setCustomValidity("გთხოვთ, შეავსოთ ეს ველი.");
+        } else if (field instanceof HTMLInputElement && field.type === "email" && field.validity.typeMismatch) {
+          field.setCustomValidity("გთხოვთ, შეიყვანოთ ელფოსტის სწორი მისამართი.");
+        } else {
+          field.setCustomValidity("");
+        }
+      };
+
+      field.addEventListener("input", updateValidationMessage);
+      field.addEventListener("change", updateValidationMessage);
+      updateValidationMessage();
+    });
+  }
+
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
 
