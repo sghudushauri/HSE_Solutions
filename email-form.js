@@ -21,6 +21,7 @@ forms.forEach((form) => {
   const isGeorgian = document.documentElement.lang === "ka";
 
   if (isGeorgian) {
+    form.noValidate = true;
     const requiredFields = form.querySelectorAll("input[required], textarea[required]");
     requiredFields.forEach((field) => {
       const updateValidationMessage = () => {
@@ -35,12 +36,28 @@ forms.forEach((form) => {
 
       field.addEventListener("input", updateValidationMessage);
       field.addEventListener("change", updateValidationMessage);
+      field.addEventListener("input", () => {
+        if (form.checkValidity() && status.dataset.state === "error") {
+          status.removeAttribute("data-state");
+          status.textContent = "";
+        }
+      });
       updateValidationMessage();
     });
   }
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
+
+    if (!form.checkValidity()) {
+      const invalidField = form.querySelector(":invalid");
+      if (invalidField instanceof HTMLElement) {
+        status.dataset.state = "error";
+        status.textContent = invalidField.validationMessage;
+        invalidField.focus();
+      }
+      return;
+    }
 
     if (isSubmitting) {
       return;
